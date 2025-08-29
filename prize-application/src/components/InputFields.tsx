@@ -72,13 +72,13 @@ const WalletButton = styled.button`
   }
 `;
 
-const WalletButtonText = styled.span`
+const WalletButtonText = styled.span<{ walletConnected: boolean }>`
   font-family: Pretendard;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.193;
   letter-spacing: -1.58%;
-  color: #BDBDBD;
+  color: ${({ walletConnected }) => walletConnected ? '#131517' : '#BDBDBD'};
 `;
 
 const InputFields: React.FC<InputFieldsProps> = ({
@@ -93,7 +93,7 @@ const InputFields: React.FC<InputFieldsProps> = ({
         <IconContainer>
           <WalletIcon />
         </IconContainer>
-        <WalletButtonText>
+        <WalletButtonText walletConnected={walletConnected}>
           {walletConnected ? '지갑이 연결되었습니다' : '지갑을 연결해주세요...'}
         </WalletButtonText>
       </WalletButton>

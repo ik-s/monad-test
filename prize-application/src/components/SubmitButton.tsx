@@ -41,7 +41,7 @@ const ButtonText = styled.span`
 const SubmitButton: React.FC<SubmitButtonProps> = ({ onClick, disabled }) => {
   return (
     <Button onClick={onClick} disabled={disabled}>
-      <ButtonText>응모 완료</ButtonText>
+      <ButtonText>응모하기</ButtonText>
     </Button>
   );
 };
