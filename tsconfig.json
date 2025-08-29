@@ -1,22 +1,21 @@
 {
   "compilerOptions": {
-    "baseUrl": "./",
-    "rootDir": "src",
+    "target": "ESNext",
+    "lib": ["ES2022", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+
+    "jsx": "react-jsx",
+
+    "baseUrl": "./prize-application",
+    "rootDir": "./prize-application/src",
     "paths": {
       "~/*": ["./src/*"]
     },
-
-    "target": "ES2022",
-    "lib": ["ES2022", "DOM"],
-    "module": "NodeNext",
-    "moduleResolution": "NodeNext",
     "resolveJsonModule": true,
     "verbatimModuleSyntax": true,
-    "allowJs": true,
-    "checkJs": true,
 
-    /* EMIT RULES */
-    "outDir": "./dist",
+    "outDir": "./prize-application/dist",
     "declaration": true,
     "declarationMap": true,
     "sourceMap": true,
@@ -27,5 +26,6 @@
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true
   },
-  "include": ["src/**/*"]
+  "include": ["prize-application/src/**/*"],
+  "exclude": ["prize-application/dist", "node_modules"]
 }

@@ -1,0 +1,12 @@
+import React from 'react';
+
+const ClockIcon: React.FC = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+    <g fill="none" stroke="currentColor" strokeLinejoin="round" strokeWidth="4">
+      <path d="M24 44c11.046 0 20-8.954 20-20S35.046 4 24 4S4 12.954 4 24s8.954 20 20 20Z"/>
+      <path strokeLinecap="round" d="M24.008 12v12.01l8.479 8.48"/>
+    </g>
+  </svg>
+);
+
+export default ClockIcon;
